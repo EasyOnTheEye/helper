@@ -34,7 +34,7 @@
     "react-dom": "^19.1.0",
     "tsup": "^8.3.6",
     "typescript": "^5.3.3",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.11"
   },
   "keywords": [
     "helper",
